@@ -23,7 +23,7 @@ $table  = $_GET['table'] ?? $allowed[0];
 if (!in_array($table,$allowed,true)) $table = $allowed[0];
 
 $mode = $_GET['mode'] ?? 'list'; // list/create/edit/delete
-$id   = $_GET['id'] ?? null;
+$id   = $_GET['id'] ?? null;-
 
 $schema = [
   'room' => ['pk'=>'room_id','cols'=>['room_id','type','price','place','number']],
